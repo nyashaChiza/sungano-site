@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --green-deep: #1A7A4A;
+  --green-action: #2ECC71;
+  --green-pale: #E8F8F0;
+  --green-subtle: #C6EDD8;
+  --text-dark: #1C1C1E;
+  --text-medium: #6B7280;
+  --text-light: #9CA3AF;
+  --bg-light: #F3F4F6;
+  --amber: #F59E0B;
+  --green-confirm: #10B981;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: var(--green-subtle);
+  color: var(--text-dark);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--text-dark);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 1.5s ease-in-out infinite;
+}
